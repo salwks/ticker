@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30T03:56:21.446787Z",
-  "count": 13309,
+  "lastUpdated": "2026-12-01T11:29:12.551550Z",
+  "count": 13303,
   "tickers": [
     {
       "symbol": "A",
@@ -5627,12 +5627,6 @@
     {
       "symbol": "ATLC",
       "name": "Atlanticus Holdings Corporation - Common Stock",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "ATLCL",
-      "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -13007,12 +13001,6 @@
     {
       "symbol": "CDRO",
       "name": "Codere Online Luxembourg, S.A. - Ordinary Shares",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "CDROW",
-      "name": "Codere Online Luxembourg, S.A. - Warrants",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -23776,7 +23764,7 @@
     },
     {
       "symbol": "EVRL",
-      "name": "Everli Global Holdings - Class A Ordinary Shares",
+      "name": "Everli Global Holdings - Class A Common Stock",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -26434,7 +26422,7 @@
     },
     {
       "symbol": "FLQL",
-      "name": "Franklin U.S. Large Cap Multifactor Index ETF",
+      "name": "Franklin Core U.S. Enhanced Equity ETF",
       "exchange": "BATS",
       "isETF": false
     },
@@ -32655,12 +32643,6 @@
       "isETF": false
     },
     {
-      "symbol": "HFSP",
-      "name": "TradersAI Large Cap Equity & Cash ETF",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
       "symbol": "HFWA",
       "name": "Heritage Financial Corporation - Common Stock",
       "exchange": "NASDAQ",
@@ -34259,12 +34241,6 @@
     {
       "symbol": "HZN",
       "name": "Bright Horizon Energy Corporation Common Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "HZO",
-      "name": "MarineMax, Inc.  (FL) Common Stock",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -52006,7 +51982,7 @@
     },
     {
       "symbol": "OPHI",
-      "name": "CollPlant Biotechnologies Ltd. - Ordinary Shares",
+      "name": "OptiPhi Computing Ltd. - Ordinary Shares",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -53352,12 +53328,6 @@
       "symbol": "PBJN",
       "name": "PGIM S&P 500 Buffer 20 ETF - June",
       "exchange": "BATS",
-      "isETF": false
-    },
-    {
-      "symbol": "PBK",
-      "name": "PowerBank Corporation - Common Stock",
-      "exchange": "NASDAQ",
       "isETF": false
     },
     {
@@ -55668,6 +55638,12 @@
       "symbol": "POWA",
       "name": "Invesco Bloomberg Pricing Power ETF",
       "exchange": "NYSE ARCA",
+      "isETF": false
+    },
+    {
+      "symbol": "POWB",
+      "name": "PowerBank Corporation - Common Stock",
+      "exchange": "NASDAQ",
       "isETF": false
     },
     {
@@ -73413,18 +73389,6 @@
       "isETF": false
     },
     {
-      "symbol": "VAL",
-      "name": "Valaris Limited Common Shares",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "VAL.W",
-      "name": "Valaris Limited Warrants",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
       "symbol": "VALE",
       "name": "VALE S.A.  American Depositary Shares Each Representing one common share",
       "exchange": "NYSE",
@@ -79792,7 +79756,7 @@
     },
     {
       "symbol": "ZWZZT",
-      "name": "NASDAQ TEST STOCK despac Test",
+      "name": "NASDAQ TEST STOCK Name cusip change",
       "exchange": "NASDAQ",
       "isETF": false
     },
