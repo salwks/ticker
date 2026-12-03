@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T17:59:23.158218Z",
-  "count": 13307,
+  "lastUpdated": "2026-12-03T21:58:16.779894Z",
+  "count": 13319,
   "tickers": [
     {
       "symbol": "A",
@@ -1410,6 +1410,12 @@
       "symbol": "AEC",
       "name": "Anfield Energy Inc. - Common Shares",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "AECO",
+      "name": "Wedbush Analog Economy ETF",
+      "exchange": "OTHER",
       "isETF": false
     },
     {
@@ -9706,7 +9712,7 @@
     },
     {
       "symbol": "BN",
-      "name": "Brookfield Corporation Class A Limited Voting Shares",
+      "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -9881,12 +9887,6 @@
     {
       "symbol": "BNS",
       "name": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "BNT",
-      "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -11747,12 +11747,6 @@
     {
       "symbol": "BZFD",
       "name": "BuzzFeed, Inc. - Class A Common Stock",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "BZFDW",
-      "name": "BuzzFeed, Inc. - Warrant",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -14229,12 +14223,6 @@
       "isETF": false
     },
     {
-      "symbol": "CINGW",
-      "name": "Cingulate Inc. - Warrants",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
       "symbol": "CINT",
       "name": "CI&T Inc Class A Common Shares",
       "exchange": "NYSE",
@@ -15828,6 +15816,12 @@
       "symbol": "CPOP",
       "name": "Pop Culture Group Co., Ltd - Class A Ordinary Shares",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "CPQI",
+      "name": "Counterpoint Quantitative International Equity ETF",
+      "exchange": "NYSE ARCA",
       "isETF": false
     },
     {
@@ -18192,6 +18186,12 @@
       "symbol": "DDOG",
       "name": "Datadog, Inc. - Class A Common Stock",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "DDRX",
+      "name": "Themes Memory ETF",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -21963,6 +21963,18 @@
       "isETF": false
     },
     {
+      "symbol": "ELRY",
+      "name": "Elroy Air, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "ELRYW",
+      "name": "Elroy Air, Inc. - Warrant",
+      "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
       "symbol": "ELS",
       "name": "Equity Lifestyle Properties, Inc. Common Stock",
       "exchange": "NYSE",
@@ -24690,6 +24702,12 @@
       "symbol": "FCEL",
       "name": "FuelCell Energy, Inc. - Common Stock",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "FCEX",
+      "name": "Tradr 2X Long FCEL Daily ETF",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -36933,24 +36951,6 @@
       "isETF": false
     },
     {
-      "symbol": "IPXG",
-      "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "IPXGU",
-      "name": "Inection Point Acquisition Corp. VII  - Unit",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "IPXGW",
-      "name": "Inection Point Acquisition Corp. VII  - Warrant",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
       "symbol": "IQ",
       "name": "iQIYI, Inc. - American Depositary Shares",
       "exchange": "NASDAQ",
@@ -38729,6 +38729,12 @@
     {
       "symbol": "JIDE",
       "name": "JPMorgan International Dynamic ETF",
+      "exchange": "NYSE ARCA",
+      "isETF": false
+    },
+    {
+      "symbol": "JIDG",
+      "name": "John Hancock International Dynamic Growth Select ETF",
       "exchange": "NYSE ARCA",
       "isETF": false
     },
@@ -44415,6 +44421,12 @@
       "isETF": false
     },
     {
+      "symbol": "MEMT",
+      "name": "Tradr Triple Threat 2X Long Memory Daily ETF",
+      "exchange": "BATS",
+      "isETF": false
+    },
+    {
       "symbol": "MEMX",
       "name": "Matthews Emerging Markets ex China Active ETF",
       "exchange": "NYSE ARCA",
@@ -45495,6 +45507,12 @@
       "isETF": false
     },
     {
+      "symbol": "MLRX",
+      "name": "iShares MSCI USA Select Screened ETF",
+      "exchange": "NYSE ARCA",
+      "isETF": false
+    },
+    {
       "symbol": "MLSS",
       "name": "Milestone Scientific, Inc. Common Stock",
       "exchange": "AMEX",
@@ -46320,6 +46338,12 @@
       "symbol": "MRVL",
       "name": "Marvell Technology, Inc. - Common Stock",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "MRVQ",
+      "name": "Tradr 2X Short MRVL Daily ETF",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -48681,6 +48705,12 @@
       "isETF": false
     },
     {
+      "symbol": "NG",
+      "name": "NovaGold Corp Voting Common Stock",
+      "exchange": "NYSE",
+      "isETF": false
+    },
+    {
       "symbol": "NGEN",
       "name": "NervGen Pharma Corp. - Common stock",
       "exchange": "NASDAQ",
@@ -50386,7 +50416,7 @@
     },
     {
       "symbol": "NVGS",
-      "name": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)",
+      "name": "Navigator Gas plc Ordinary Shares",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -50898,6 +50928,12 @@
       "symbol": "OAK$B",
       "name": "Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units",
       "exchange": "NYSE",
+      "isETF": false
+    },
+    {
+      "symbol": "OAKB",
+      "name": "Oakmark Bond Fund: ETF Class Shares",
+      "exchange": "NYSE ARCA",
       "isETF": false
     },
     {
@@ -52104,6 +52140,12 @@
       "symbol": "OPRX",
       "name": "OptimizeRx Corporation - Common Stock",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "OPTC",
+      "name": "Themes Optical ETF",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -53469,6 +53511,12 @@
       "isETF": false
     },
     {
+      "symbol": "PBT",
+      "name": "PBT Land and Minerals, Inc. Class A Common Stock",
+      "exchange": "NYSE",
+      "isETF": false
+    },
+    {
       "symbol": "PBTP",
       "name": "Invesco 0-5 Yr US TIPS ETF",
       "exchange": "BATS",
@@ -54171,6 +54219,12 @@
       "isETF": false
     },
     {
+      "symbol": "PFDM",
+      "name": "Pathfinder Disciplined Midcap Equity ETF",
+      "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
       "symbol": "PFE",
       "name": "Pfizer, Inc. Common Stock",
       "exchange": "NYSE",
@@ -54659,12 +54713,6 @@
     {
       "symbol": "PIII",
       "name": "P3 Health Partners Inc. - Class A Common Stock",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "PIIIW",
-      "name": "P3 Health Partners Inc. - Warrant",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -58313,6 +58361,12 @@
     {
       "symbol": "QUAL",
       "name": "iShares MSCI USA Quality Factor ETF",
+      "exchange": "BATS",
+      "isETF": false
+    },
+    {
+      "symbol": "QUAT",
+      "name": "Tradr Triple Threat 2X Long Quantum Daily ETF",
       "exchange": "BATS",
       "isETF": false
     },
@@ -64203,12 +64257,6 @@
       "isETF": false
     },
     {
-      "symbol": "SLE",
-      "name": "Super League Enterprise, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
       "symbol": "SLF",
       "name": "Sun Life Financial Inc. Common Stock",
       "exchange": "NYSE",
@@ -65484,6 +65532,12 @@
       "symbol": "SPAQ",
       "name": "Horizon Kinetics SPAC Active ETF",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "SPAT",
+      "name": "Tradr Triple Threat 2X Long Space Daily ETF",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -67185,6 +67239,12 @@
       "isETF": false
     },
     {
+      "symbol": "SUPA",
+      "name": "Superplanet, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
       "symbol": "SUPN",
       "name": "Supernus, Inc. - Common Stock",
       "exchange": "NASDAQ",
@@ -68484,12 +68544,6 @@
       "symbol": "TECB",
       "name": "iShares U.S. Tech Breakthrough Multisector ETF",
       "exchange": "NYSE ARCA",
-      "isETF": false
-    },
-    {
-      "symbol": "TECH",
-      "name": "Bio-Techne Corp - Common Stock",
-      "exchange": "NASDAQ",
       "isETF": false
     },
     {
@@ -74397,6 +74451,12 @@
       "isETF": false
     },
     {
+      "symbol": "VLOX",
+      "name": "Tradr 2X Long VLO Daily ETF",
+      "exchange": "BATS",
+      "isETF": false
+    },
+    {
       "symbol": "VLRS",
       "name": "Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates",
       "exchange": "NYSE",
@@ -78123,6 +78183,12 @@
       "isETF": false
     },
     {
+      "symbol": "XPU",
+      "name": "KICK CPU Index ETF",
+      "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
       "symbol": "XQBT",
       "name": "Amplify Top 10 Quantum ETF",
       "exchange": "NYSE ARCA",
@@ -78503,6 +78569,12 @@
     {
       "symbol": "XVAD",
       "name": "FT Vest AMD & Target Income ETF",
+      "exchange": "BATS",
+      "isETF": false
+    },
+    {
+      "symbol": "XVAI",
+      "name": "FT Vest ANT & Target Income ETF",
       "exchange": "BATS",
       "isETF": false
     },
