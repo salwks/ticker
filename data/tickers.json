@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T21:58:16.779894Z",
-  "count": 13319,
+  "lastUpdated": "2026-12-04T11:25:54.188270Z",
+  "count": 13314,
   "tickers": [
     {
       "symbol": "A",
@@ -7107,12 +7107,6 @@
       "isETF": false
     },
     {
-      "symbol": "BBAI.W",
-      "name": "BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
       "symbol": "BBAR",
       "name": "Banco BBVA Argentina S.A. ADS",
       "exchange": "NYSE",
@@ -12711,12 +12705,6 @@
       "isETF": false
     },
     {
-      "symbol": "CCHH",
-      "name": "CCH Holdings Ltd - Class A Ordinary Shares",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
       "symbol": "CCHP",
       "name": "Global X China Semiconductor ETF",
       "exchange": "NASDAQ",
@@ -15747,12 +15735,6 @@
       "isETF": false
     },
     {
-      "symbol": "CPHY",
-      "name": "F/m Compoundr High Yield Bond ETF",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
       "symbol": "CPII",
       "name": "American Beacon Ionic Inflation Protection ETF",
       "exchange": "NYSE ARCA",
@@ -15780,6 +15762,12 @@
       "symbol": "CPLS",
       "name": "AB Core Plus Bond ETF",
       "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
+      "symbol": "CPMN",
+      "name": "WisdomTree Efficient Copper Plus Copper Miners Fund",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -21688,7 +21676,7 @@
     },
     {
       "symbol": "EHGO",
-      "name": "Eshallgo Inc. - Class A Ordinary Shares",
+      "name": "Eshallgo International Inc - Class A Ordinary Shares",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -25098,6 +25086,12 @@
       "symbol": "FDV",
       "name": "Federated Hermes U.S. Strategic Dividend ETF",
       "exchange": "NYSE ARCA",
+      "isETF": false
+    },
+    {
+      "symbol": "FDVS",
+      "name": "Foodverse Holding Limited - Class A Ordinary Shares",
+      "exchange": "NASDAQ",
       "isETF": false
     },
     {
@@ -30807,18 +30801,6 @@
       "isETF": false
     },
     {
-      "symbol": "GPMT",
-      "name": "Granite Point Mortgage Trust Inc. Common Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "GPMT$A",
-      "name": "Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
       "symbol": "GPN",
       "name": "Global Payments Inc. Common Stock",
       "exchange": "NYSE",
@@ -34278,6 +34260,12 @@
       "symbol": "HYTR",
       "name": "Counterpoint High Yield Trend ETF",
       "exchange": "NYSE",
+      "isETF": false
+    },
+    {
+      "symbol": "HYUG",
+      "name": "Leverage Shares Hyundai Group ETF",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -39720,24 +39708,6 @@
       "symbol": "KC",
       "name": "Kingsoft Cloud Holdings Limited - American Depositary Shares",
       "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "KCA.U",
-      "name": "Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "KCAC.U",
-      "name": "Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "KCAC.W",
-      "name": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
-      "exchange": "NYSE",
       "isETF": false
     },
     {
@@ -49923,6 +49893,18 @@
       "isETF": false
     },
     {
+      "symbol": "NTH",
+      "name": "Nth Cycle Holdings, Inc. Common Stock",
+      "exchange": "NYSE",
+      "isETF": false
+    },
+    {
+      "symbol": "NTH.W",
+      "name": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
+      "exchange": "NYSE",
+      "isETF": false
+    },
+    {
       "symbol": "NTHI",
       "name": "NeOnc Technologies Holdings, Inc. - Common Stock",
       "exchange": "NASDAQ",
@@ -52751,12 +52733,6 @@
     {
       "symbol": "OXLCO",
       "name": "Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",
-      "exchange": "NASDAQ",
-      "isETF": false
-    },
-    {
-      "symbol": "OXLCZ",
-      "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027",
       "exchange": "NASDAQ",
       "isETF": false
     },
@@ -61755,6 +61731,12 @@
       "isETF": false
     },
     {
+      "symbol": "SAMU",
+      "name": "Leverage Shares Samsung Group ETF",
+      "exchange": "BATS",
+      "isETF": false
+    },
+    {
       "symbol": "SAN",
       "name": "Banco Santander, S.A. Sponsored ADR (Spain)",
       "exchange": "NYSE",
@@ -63879,12 +63861,6 @@
       "isETF": false
     },
     {
-      "symbol": "SITC",
-      "name": "SITE Centers Corp. Common Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
       "symbol": "SITE",
       "name": "SiteOne Landscape Supply, Inc. Common Stock",
       "exchange": "NYSE",
@@ -64044,6 +64020,12 @@
       "symbol": "SKF",
       "name": "ProShares UltraShort Financials",
       "exchange": "NYSE ARCA",
+      "isETF": false
+    },
+    {
+      "symbol": "SKHH",
+      "name": "Leverage Shares SK Group ETF",
+      "exchange": "BATS",
       "isETF": false
     },
     {
@@ -69105,12 +69087,6 @@
       "isETF": false
     },
     {
-      "symbol": "THNR",
-      "name": "Amplify Weight Loss Drug & Treatment ETF",
-      "exchange": "NYSE ARCA",
-      "isETF": false
-    },
-    {
       "symbol": "THO",
       "name": "Thor Industries, Inc. Common Stock",
       "exchange": "NYSE",
@@ -72042,12 +72018,6 @@
       "symbol": "UDEC",
       "name": "Innovator U.S. Equity Ultra Buffer ETF - December",
       "exchange": "BATS",
-      "isETF": false
-    },
-    {
-      "symbol": "UDI",
-      "name": "USCF Dividend Income Fund",
-      "exchange": "NYSE ARCA",
       "isETF": false
     },
     {
