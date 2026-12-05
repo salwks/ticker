@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T11:25:54.188270Z",
-  "count": 13314,
+  "lastUpdated": "2026-12-05T04:03:10.265698Z",
+  "count": 13308,
   "tickers": [
     {
       "symbol": "A",
@@ -2207,42 +2207,6 @@
     {
       "symbol": "AHRT$A",
       "name": "AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "AHT",
-      "name": "Ashford Hospitality Trust Inc Common Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "AHT$D",
-      "name": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "AHT$F",
-      "name": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "AHT$G",
-      "name": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "AHT$H",
-      "name": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock",
-      "exchange": "NYSE",
-      "isETF": false
-    },
-    {
-      "symbol": "AHT$I",
-      "name": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -24537,6 +24501,12 @@
       "isETF": false
     },
     {
+      "symbol": "FBLLU",
+      "name": "Football Manager SPAC Inc. - Units",
+      "exchange": "NASDAQ",
+      "isETF": false
+    },
+    {
       "symbol": "FBNC",
       "name": "First Bancorp - Common Stock",
       "exchange": "NASDAQ",
@@ -38566,7 +38536,7 @@
     },
     {
       "symbol": "JGH",
-      "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -47547,12 +47517,6 @@
       "isETF": false
     },
     {
-      "symbol": "MYND",
-      "name": "Mynd.ai, Inc. American Depositary Shares",
-      "exchange": "AMEX",
-      "isETF": false
-    },
-    {
       "symbol": "MYO",
       "name": "Myomo Inc. Common Stock",
       "exchange": "AMEX",
@@ -47674,7 +47638,7 @@
     },
     {
       "symbol": "NAD",
-      "name": "Nuveen Quality Municipal Income Fund Common Stock",
+      "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -48292,7 +48256,7 @@
     },
     {
       "symbol": "NEA",
-      "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01",
+      "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -49138,7 +49102,7 @@
     },
     {
       "symbol": "NMI",
-      "name": "Nuveen Municipal Income Fund, Inc. Common Stock",
+      "name": "Nuveen Municipal High Income Fund, Inc. Common Stock",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -49486,7 +49450,7 @@
     },
     {
       "symbol": "NPCT",
-      "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest",
       "exchange": "NYSE",
       "isETF": false
     },
@@ -52108,7 +52072,7 @@
     },
     {
       "symbol": "OPRA",
-      "name": "Opera Limited - American Depositary Shares",
+      "name": "Opera Limited - Ordinary Shares",
       "exchange": "NASDAQ",
       "isETF": false
     },
